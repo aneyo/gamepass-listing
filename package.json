@@ -1,0 +1,16 @@
+{
+  "name": "gamepass-listing-fetch",
+  "version": "0.0.1",
+  "description": "scripting thing to fetch gamepass listing data",
+  "type": "module",
+  "main": "fetch.js",
+  "author": "aneyo",
+  "license": "ISC",
+  "dependencies": {
+    "@adobe/node-fetch-retry": "^2.2.0",
+    "chunk": "^0.0.3",
+    "node-fetch": "^3.3.1",
+    "p-queue": "^7.3.4",
+    "pretty-ms": "^8.0.0"
+  }
+}

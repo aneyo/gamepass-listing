@@ -1,0 +1,27 @@
+name: Automated Fetching Workflow
+
+on:
+  schedule:
+    - 0 */3 * * *
+
+jobs:
+  Fetch-Job:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Use this repo
+        uses: actions/checkout@v3
+
+      - name: Install Dependencies
+        run: yarn
+
+      - name: Fetch data
+        run: node fetch.js
+
+      - name: Deploy data to Pages branch
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: deploy
+          publish_dir: ./publish
+          commit_message: Automated data fetch
