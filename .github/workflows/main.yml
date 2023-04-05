@@ -2,10 +2,11 @@ name: Automated Fetching Workflow
 
 on:
   schedule:
-    - "0 */3 * * *"
+    - cron: "0 */3 * * *"
 
 jobs:
   Fetch-Job:
+    name: Fetch Data
     runs-on: ubuntu-22.04
 
     steps:
