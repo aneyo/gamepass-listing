@@ -216,15 +216,6 @@ queue.add(function () {
             purchasable: false,
           };
 
-          // let tempea = false;
-          // if (prod.LocalizedProperties[0].EligibilityProperties != null)
-          //   prod.LocalizedProperties[0].EligibilityProperties.Affirmations.forEach(
-          //     (aff) => {
-          //       if (aff.Description.toLowerCase().includes("ea access"))
-          //         tempea = true;
-          //     }
-          //   );
-
           prod.DisplaySkuAvailabilities.forEach((sku) => {
             sku.Availabilities.forEach((av, i) => {
               if (av.Actions.includes("Purchase")) {
@@ -241,16 +232,6 @@ queue.add(function () {
                   }
                 );
               }
-
-              // if (
-              //   av.Actions.includes("Purchase") &&
-              //   (av.OrderManagementData.Price.MSRP != 0 ||
-              //     (av.OrderManagementData.Price.MSRP == 0 &&
-              //       av.OrderManagementData.Price.ListPrice == 0)) &&
-              //   !sku.Sku.Properties.IsTrial
-              // )
-              //   if (tempea && av.Actions.length == 2)
-              //     game.meta.sub.eaPlay = true;
             });
           });
 
