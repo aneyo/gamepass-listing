@@ -27521,7 +27521,7 @@
           "FileId": "3030549128903521827",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
-          "Caption": "",
+          "Caption": null,
           "FileSizeInBytes": 9140064,
           "ForegroundColor": "",
           "Height": 2160,
