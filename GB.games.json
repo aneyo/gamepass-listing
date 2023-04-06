@@ -35156,6 +35156,98 @@
     "type": "Game",
     "purchasable": true
   },
+  "C2PB7STLJGS0": {
+    "id": "C2PB7STLJGS0",
+    "meta": {
+      "dev": "Visceral Games",
+      "pub": "Electronic Arts",
+      "cover": {
+        "box": {
+          "FileId": "2000000000037283684",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1462289,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "PjC2Fui9WGrd1+mQAIAB9uxWwRR+awT0U9UUQRWiqmg=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.12350.65552910726292335.3086e865-b330-4e23-8a9d-f940d5cff913.d5198f46-adfd-4181-a49e-ba3ae2b1834b",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000037283680",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 651413,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "plsfJJZp6SpzQgnBSYKToVW7mCRMZTBQeiyQXvGiUoY=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.23462.65552910726292335.3086e865-b330-4e23-8a9d-f940d5cff913.f21d4c0d-692b-4aac-bf65-b2054bfdf210",
+          "Width": 584
+        }
+      },
+      "title": "Dead Space™ 2",
+      "titleShort": "Dead Space™ 2",
+      "sub": {
+        "eaPlay": true,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2011-01-25T00:00:00.0000000Z",
+      "age": 16
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": true,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
   "BNKDKQXMXRR2": {
     "id": "BNKDKQXMXRR2",
     "meta": {
@@ -35248,112 +35340,6 @@
         "cloud": true,
         "xboxog": false,
         "x360": true,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "C2Z9D406G0KQ": {
-    "id": "C2Z9D406G0KQ",
-    "meta": {
-      "dev": "OVERKILL Software™",
-      "pub": "505 Games",
-      "cover": {
-        "box": {
-          "FileId": "2000000000035530970",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 2126032,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "KT/whoLapRkCMNuEoqCeEHWVXoQdLFls1NcwiSvYo1c=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.16169.66310835470031971.3454ddad-536a-4cf4-9c3b-605a7f9977ca.1ea2cd18-0ddf-416b-a01c-737d858bb4c8",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000035530960",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 747806,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "OZDKP9tJMoGjN+B+xUODI17rzAtsswJWekicRlMzt34=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.36921.66310835470031971.3454ddad-536a-4cf4-9c3b-605a7f9977ca.6b9489a5-2969-4f96-95a8-cd9fd0c08643",
-          "Width": 584
-        }
-      },
-      "title": "PAYDAY 2: CRIMEWAVE EDITION",
-      "titleShort": "PAYDAY 2",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2015-06-12T00:00:00.0000000Z",
-      "age": 16
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "XblOnlineCoop",
-          "Minimum": 2,
-          "Maximum": 4,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblOnlineMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 4,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Shooter"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": false,
-        "xboxog": false,
-        "x360": false,
         "xone": true,
         "xseries": true,
         "optimized": [
@@ -35470,6 +35456,122 @@
         "cloud": true,
         "xboxog": false,
         "x360": true,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "BSJG7TTSWVJ2": {
+    "id": "BSJG7TTSWVJ2",
+    "meta": {
+      "dev": "4J Studios Ltd.",
+      "pub": "Microsoft Studios",
+      "cover": {
+        "box": {
+          "FileId": "2000000000034430375",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1840613,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "Eeaa6nqTykM/cY33BiwXYRQw2fir+ejvWUXC9CkRWI4=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.58897.70306648669442933.0ad02883-9547-43ed-a595-2a807684ce15.fa8d898f-1097-46fa-b35d-22ceefda2a7a",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000034430367",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 854339,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "FlbtQMezcKodjn/5dUsoMbx5nJAZLu80hmmVgZRSzQI=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.22038.70306648669442933.0ad02883-9547-43ed-a595-2a807684ce15.63d34adc-d5c6-4fc5-b1b3-49ca961b5789",
+          "Width": 584
+        }
+      },
+      "title": "Banjo-Kazooie",
+      "titleShort": "Banjo-Kazooie",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2010-01-11T00:00:00.0000000Z",
+      "age": 0
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "Capability4k",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": [
+            "Xbox"
+          ],
+          "Group": null
+        },
+        {
+          "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "CapabilityXboxEnhanced",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Classics",
+        "Platformer"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": false,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": false,
         "xone": true,
         "xseries": true,
         "optimized": [
@@ -37192,225 +37294,6 @@
     "type": "Game",
     "purchasable": true
   },
-  "BQR7QS0F8SJ3": {
-    "id": "BQR7QS0F8SJ3",
-    "meta": {
-      "dev": "Telltale Games",
-      "pub": "Skybound Games",
-      "cover": {
-        "box": {
-          "FileId": "2000000000031821113",
-          "EISListingIdentifier": {
-            "ListingId": "1152921504657412419",
-            "AssetId": "1152921504915289380"
-          },
-          "BackgroundColor": "#FFFFFF",
-          "Caption": "",
-          "FileSizeInBytes": 1914594,
-          "ForegroundColor": "#FFFFFF",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "ZWPhevQJW0K7kPoqTOJCOr+AcNCQqtGmrKujEbfr9XA=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.25445.68746382496567220.612ba4aa-3f7b-4b25-b141-a20112197dde.672c59e8-ed5c-4277-b00b-62c66d6d6c51",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000031821204",
-          "EISListingIdentifier": {
-            "ListingId": "1152921504657412419",
-            "AssetId": "1152921504915289376"
-          },
-          "BackgroundColor": "#FFFFFF",
-          "Caption": "",
-          "FileSizeInBytes": 788740,
-          "ForegroundColor": "#FFFFFF",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "2lBTECm5Ej0cQ738LBuY80uZemW0n5S3CHGGjgiVhvQ=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.20698.68746382496567220.612ba4aa-3f7b-4b25-b141-a20112197dde.7f69f513-43b9-4a17-a9f4-e722104dcb50",
-          "Width": 584
-        }
-      },
-      "title": "The Walking Dead: A New Frontier - The Complete Season (Episodes 1-5)",
-      "titleShort": "The Walking Dead: A New Frontier - Complete",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2016-12-20T00:00:00.0000000Z",
-      "age": 16
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": null,
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "BSJG7TTSWVJ2": {
-    "id": "BSJG7TTSWVJ2",
-    "meta": {
-      "dev": "4J Studios Ltd.",
-      "pub": "Microsoft Studios",
-      "cover": {
-        "box": {
-          "FileId": "2000000000034430375",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1840613,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "Eeaa6nqTykM/cY33BiwXYRQw2fir+ejvWUXC9CkRWI4=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.58897.70306648669442933.0ad02883-9547-43ed-a595-2a807684ce15.fa8d898f-1097-46fa-b35d-22ceefda2a7a",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000034430367",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 854339,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "FlbtQMezcKodjn/5dUsoMbx5nJAZLu80hmmVgZRSzQI=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.22038.70306648669442933.0ad02883-9547-43ed-a595-2a807684ce15.63d34adc-d5c6-4fc5-b1b3-49ca961b5789",
-          "Width": 584
-        }
-      },
-      "title": "Banjo-Kazooie",
-      "titleShort": "Banjo-Kazooie",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2010-01-11T00:00:00.0000000Z",
-      "age": 0
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "Capability4k",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": [
-            "Xbox"
-          ],
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "CapabilityXboxEnhanced",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Classics",
-        "Platformer"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": false,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
   "C2Q32JM0BPZL": {
     "id": "C2Q32JM0BPZL",
     "meta": {
@@ -37855,6 +37738,135 @@
       },
       "platform": {
         "pc": true,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "BRRC2BP0G9P0": {
+    "id": "BRRC2BP0G9P0",
+    "meta": {
+      "dev": "343 Industries",
+      "pub": "Microsoft Studios",
+      "cover": {
+        "box": {
+          "FileId": "2000000000036343873",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 5216411,
+          "ForegroundColor": "",
+          "Height": 2160,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "dvpDKU+AePBsSnMQzW0tJtoRhQEnrogIWZJk/hLdwj4=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.64118.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.37725d25-3e41-41e7-a2ce-6b0f9994ef5c",
+          "Width": 2160
+        },
+        "branded": {
+          "FileId": "2000000000036343867",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 541440,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "jZBnLwLW3MmSXKtJuR+sE8hddhn1Pw/580sohWk9JqA=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.37005.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.7f5ee612-e9c6-4f07-aa0c-eb83d4e8a0f7",
+          "Width": 584
+        }
+      },
+      "title": "Halo 5: Guardians",
+      "titleShort": "Halo 5: Guardians",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2015-10-27T00:00:00.0000000Z",
+      "age": 16
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "XblOnlineCoop",
+          "Minimum": 2,
+          "Maximum": 4,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblOnlineMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 24,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "Capability4k",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": [
+            "Xbox"
+          ],
+          "Group": null
+        },
+        {
+          "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "CapabilityXboxEnhanced",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Shooter"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
         "xbox": true,
         "cloud": true,
         "xboxog": false,
@@ -38391,6 +38403,109 @@
     "type": "Game",
     "purchasable": true
   },
+  "BQR7QS0F8SJ3": {
+    "id": "BQR7QS0F8SJ3",
+    "meta": {
+      "dev": "Telltale Games",
+      "pub": "Skybound Games",
+      "cover": {
+        "box": {
+          "FileId": "2000000000031821113",
+          "EISListingIdentifier": {
+            "ListingId": "1152921504657412419",
+            "AssetId": "1152921504915289380"
+          },
+          "BackgroundColor": "#FFFFFF",
+          "Caption": "",
+          "FileSizeInBytes": 1914594,
+          "ForegroundColor": "#FFFFFF",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "ZWPhevQJW0K7kPoqTOJCOr+AcNCQqtGmrKujEbfr9XA=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.25445.68746382496567220.612ba4aa-3f7b-4b25-b141-a20112197dde.672c59e8-ed5c-4277-b00b-62c66d6d6c51",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000031821204",
+          "EISListingIdentifier": {
+            "ListingId": "1152921504657412419",
+            "AssetId": "1152921504915289376"
+          },
+          "BackgroundColor": "#FFFFFF",
+          "Caption": "",
+          "FileSizeInBytes": 788740,
+          "ForegroundColor": "#FFFFFF",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "2lBTECm5Ej0cQ738LBuY80uZemW0n5S3CHGGjgiVhvQ=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.20698.68746382496567220.612ba4aa-3f7b-4b25-b141-a20112197dde.7f69f513-43b9-4a17-a9f4-e722104dcb50",
+          "Width": 584
+        }
+      },
+      "title": "The Walking Dead: A New Frontier - The Complete Season (Episodes 1-5)",
+      "titleShort": "The Walking Dead: A New Frontier - Complete",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2016-12-20T00:00:00.0000000Z",
+      "age": 16
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": null,
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
   "9N7GCF5SGCXC": {
     "id": "9N7GCF5SGCXC",
     "meta": {
@@ -38532,274 +38647,6 @@
       },
       "platform": {
         "pc": true,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "BVTKN6CQ8W5F": {
-    "id": "BVTKN6CQ8W5F",
-    "meta": {
-      "dev": "Obsidian Entertainment, Inc.",
-      "pub": "Private Division",
-      "cover": {
-        "box": {
-          "FileId": "2000000000043460251",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 488685,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "VqLtply8JRReCj8E4+NhFw2bZC9qhLA/xp6bFXvjZZY=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.41558.71127714305215144.dfbe21c8-4e10-4861-b737-47393066d41d.a5829bf5-54b9-4e0f-b7a3-3772539dd491",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000044103040",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 789555,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "a3yYlV16Jk7yA3ceFqzpyr9Q6fA2gd5EYDiXIO0kTQE=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.31851.71127714305215144.dfbe21c8-4e10-4861-b737-47393066d41d.710e628d-fec8-486e-96df-6b9923a430ad",
-          "Width": 584
-        }
-      },
-      "title": "The Outer Worlds",
-      "titleShort": "",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2019-10-25T00:00:00.0000000Z",
-      "age": 18
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "Capability4k",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": [
-            "Xbox"
-          ],
-          "Group": null
-        },
-        {
-          "Name": "SinglePlayer",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": [
-            "Xbox"
-          ],
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "CapabilityXboxEnhanced",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblAchievements",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblPresence",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure",
-        "Role playing"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "9PBJL0NLFMK9": {
-    "id": "9PBJL0NLFMK9",
-    "meta": {
-      "dev": "SEGA",
-      "pub": "SEGA",
-      "cover": {
-        "box": {
-          "FileId": "2000000000067332711",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1596348,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "xfIQkgKmpyz1tnM8+Ydy2vp2u8wgbK3oiGVQ9U9/c0g=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.62149.14117812508694764.cd76a3cb-9c02-4790-93a0-eae298c80bb7.55a328e1-e09a-4431-888b-f4c6989f5683",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000067332714",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 587973,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "6f4kTWuMszTG6Z2KYwjS19v6UxWOzvFhe3HSvTAYqNw=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.65257.14117812508694764.cd76a3cb-9c02-4790-93a0-eae298c80bb7.188237e4-5102-49b6-9814-e66c5f92c34a",
-          "Width": 584
-        }
-      },
-      "title": "Yakuza Kiwami 2",
-      "titleShort": "Yakuza Kiwami 2",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2020-07-29T00:00:00.0000000Z",
-      "age": 18
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "SinglePlayer",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": [
-            "Xbox"
-          ],
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblAchievements",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblPresence",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblCloudSaves",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
         "xbox": true,
         "cloud": true,
         "xboxog": false,
@@ -39764,68 +39611,54 @@
     "type": "Game",
     "purchasable": true
   },
-  "BRRC2BP0G9P0": {
-    "id": "BRRC2BP0G9P0",
+  "9PBJL0NLFMK9": {
+    "id": "9PBJL0NLFMK9",
     "meta": {
-      "dev": "343 Industries",
-      "pub": "Microsoft Studios",
+      "dev": "SEGA",
+      "pub": "SEGA",
       "cover": {
         "box": {
-          "FileId": "2000000000036343873",
+          "FileId": "2000000000067332711",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 5216411,
+          "FileSizeInBytes": 1596348,
           "ForegroundColor": "",
-          "Height": 2160,
+          "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "dvpDKU+AePBsSnMQzW0tJtoRhQEnrogIWZJk/hLdwj4=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.64118.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.37725d25-3e41-41e7-a2ce-6b0f9994ef5c",
-          "Width": 2160
+          "UnscaledImageSHA256Hash": "xfIQkgKmpyz1tnM8+Ydy2vp2u8wgbK3oiGVQ9U9/c0g=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.62149.14117812508694764.cd76a3cb-9c02-4790-93a0-eae298c80bb7.55a328e1-e09a-4431-888b-f4c6989f5683",
+          "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000036343867",
+          "FileId": "2000000000067332714",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 541440,
+          "FileSizeInBytes": 587973,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "jZBnLwLW3MmSXKtJuR+sE8hddhn1Pw/580sohWk9JqA=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.37005.69279545232152045.f1a4a87c-fcc9-4b7c-a620-f6c56eb2d5ad.7f5ee612-e9c6-4f07-aa0c-eb83d4e8a0f7",
+          "UnscaledImageSHA256Hash": "6f4kTWuMszTG6Z2KYwjS19v6UxWOzvFhe3HSvTAYqNw=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.65257.14117812508694764.cd76a3cb-9c02-4790-93a0-eae298c80bb7.188237e4-5102-49b6-9814-e66c5f92c34a",
           "Width": 584
         }
       },
-      "title": "Halo 5: Guardians",
-      "titleShort": "Halo 5: Guardians",
+      "title": "Yakuza Kiwami 2",
+      "titleShort": "Yakuza Kiwami 2",
       "sub": {
         "eaPlay": false,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2015-10-27T00:00:00.0000000Z",
-      "age": 16
+      "release": "2020-07-29T00:00:00.0000000Z",
+      "age": 18
     },
     "props": {
       "features": [
-        {
-          "Name": "XblOnlineCoop",
-          "Minimum": 2,
-          "Maximum": 4,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblOnlineMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 24,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
         {
           "Name": "BroadcastSupport",
           "Minimum": null,
@@ -39834,7 +39667,7 @@
           "Group": null
         },
         {
-          "Name": "Capability4k",
+          "Name": "SinglePlayer",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": [
@@ -39850,7 +39683,21 @@
           "Group": null
         },
         {
-          "Name": "CapabilityXboxEnhanced",
+          "Name": "XblAchievements",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblPresence",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblCloudSaves",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": null,
@@ -39865,7 +39712,7 @@
         }
       ],
       "category": [
-        "Shooter"
+        "Action & adventure"
       ],
       "flags": {
         "demo": false,
@@ -39893,75 +39740,54 @@
     "type": "Game",
     "purchasable": true
   },
-  "BTNPS60N3114": {
-    "id": "BTNPS60N3114",
+  "C5DZFZ6NC5SQ": {
+    "id": "C5DZFZ6NC5SQ",
     "meta": {
-      "dev": "DR Studios",
-      "pub": "505 Games",
+      "dev": "Double Fine Productions",
+      "pub": "Double Fine Productions",
       "cover": {
         "box": {
-          "FileId": "2000000000033722050",
+          "FileId": "2000000000034970843",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 1774247,
+          "FileSizeInBytes": 2311952,
           "ForegroundColor": "",
           "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "6+HFzW8QM0sp0AKJ76VWTt/yqZ1q5Y74RNRBxT3A2EA=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.57835.70406876433810089.4beffaca-3fee-4154-a21f-ecd9b3bedbb3.c2203645-e73c-4760-bdbe-f1bcf32a0a05",
+          "UnscaledImageSHA256Hash": "cXzZ98sIv0My6dwG2qDzSgvn9kgFfxQM2MwVDVvAhXQ=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.31857.67187313298816901.62c70448-0dd4-4a12-b42b-cdc666dbd510.bd7776b3-0c14-4bd7-9395-27887e6a16e9",
           "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000033722031",
+          "FileId": "2000000000034970774",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 809179,
+          "FileSizeInBytes": 1069885,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "oGAx0lRJzsKkEJF7ncMf9rpr3wTalti+O8aCNoDoU1o=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.24736.70406876433810089.4beffaca-3fee-4154-a21f-ecd9b3bedbb3.46faec44-8cec-4a16-b73c-e851f385ea4c",
+          "UnscaledImageSHA256Hash": "9AkIcbu9VTdsQY8ACGWzk79TbGZCob8CnW+gkCcemwU=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.2548.67187313298816901.62c70448-0dd4-4a12-b42b-cdc666dbd510.c24e4db7-ec2e-4199-bb60-0a030e7fb982",
           "Width": 584
         }
       },
-      "title": "Terraria",
-      "titleShort": "Terraria",
+      "title": "Brütal Legend",
+      "titleShort": "Brütal Legend",
       "sub": {
         "eaPlay": false,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2014-11-14T00:00:00.0000000Z",
-      "age": 7
+      "release": "2014-09-22T00:00:00.0000000Z",
+      "age": 16
     },
     "props": {
       "features": [
-        {
-          "Name": "XblLocalCoop",
-          "Minimum": 2,
-          "Maximum": 8,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblOnlineCoop",
-          "Minimum": 2,
-          "Maximum": 8,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblLocalMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 4,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
         {
           "Name": "XblOnlineMultiPlayer",
           "Minimum": 2,
@@ -39977,6 +39803,109 @@
           "Group": null
         },
         {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure",
+        "Strategy",
+        "Simulation"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": false,
+        "xboxog": false,
+        "x360": true,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "BVTKN6CQ8W5F": {
+    "id": "BVTKN6CQ8W5F",
+    "meta": {
+      "dev": "Obsidian Entertainment, Inc.",
+      "pub": "Private Division",
+      "cover": {
+        "box": {
+          "FileId": "2000000000043460251",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 488685,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "VqLtply8JRReCj8E4+NhFw2bZC9qhLA/xp6bFXvjZZY=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.41558.71127714305215144.dfbe21c8-4e10-4861-b737-47393066d41d.a5829bf5-54b9-4e0f-b7a3-3772539dd491",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000044103040",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 789555,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "a3yYlV16Jk7yA3ceFqzpyr9Q6fA2gd5EYDiXIO0kTQE=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.31851.71127714305215144.dfbe21c8-4e10-4861-b737-47393066d41d.710e628d-fec8-486e-96df-6b9923a430ad",
+          "Width": 584
+        }
+      },
+      "title": "The Outer Worlds",
+      "titleShort": "",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2019-10-25T00:00:00.0000000Z",
+      "age": 18
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "Capability4k",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": [
+            "Xbox"
+          ],
+          "Group": null
+        },
+        {
           "Name": "SinglePlayer",
           "Minimum": null,
           "Maximum": null,
@@ -39986,16 +39915,145 @@
           "Group": null
         },
         {
-          "Name": "SharedSplitScreen",
+          "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "CapabilityXboxEnhanced",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblAchievements",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblPresence",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure",
+        "Role playing"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "C2B4T86TXLRS": {
+    "id": "C2B4T86TXLRS",
+    "meta": {
+      "dev": "inXile entertainment, inc. ",
+      "pub": "inXile entertainment, inc. ",
+      "cover": {
+        "box": {
+          "FileId": "2000000000035448472",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 6407062,
+          "ForegroundColor": "",
+          "Height": 2160,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "LIdbHqqtyejR31406aMncVOnc6PE4BqRV32iC9J7Pzw=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.34604.65351109767529701.defb4d0d-acab-4fd9-8208-7283068f991e.34d0241a-bbac-43d8-8e46-541283f89936",
+          "Width": 2160
+        },
+        "branded": {
+          "FileId": "2000000000035448571",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 726991,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "lnRNrclW/wG5KfdFYVa2geurKoQkOajLQE9INxQlpMc=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.29846.65351109767529701.defb4d0d-acab-4fd9-8208-7283068f991e.abbda176-3f77-46f6-b053-9f13b70406e9",
+          "Width": 584
+        }
+      },
+      "title": "The Bard's Tale IV: Director's Cut",
+      "titleShort": "The Bard’s Tale IV: Director’s Cut",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2019-08-27T15:00:00.0000000Z",
+      "age": 16
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "SinglePlayer",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": [
+            "Desktop",
             "Xbox"
           ],
           "Group": null
         },
         {
           "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "CapabilityXboxEnhanced",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": null,
@@ -40030,6 +40088,13 @@
           "Group": null
         },
         {
+          "Name": "XPA",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
           "Name": "XboxLive",
           "Minimum": null,
           "Maximum": null,
@@ -40039,7 +40104,6 @@
       ],
       "category": [
         "Action & adventure",
-        "Platformer",
         "Role playing"
       ],
       "flags": {
@@ -40049,7 +40113,7 @@
         "eaTrial": false
       },
       "platform": {
-        "pc": false,
+        "pc": true,
         "xbox": true,
         "cloud": true,
         "xboxog": false,
@@ -41832,6 +41896,181 @@
     "type": "Game",
     "purchasable": true
   },
+  "BTNPS60N3114": {
+    "id": "BTNPS60N3114",
+    "meta": {
+      "dev": "DR Studios",
+      "pub": "505 Games",
+      "cover": {
+        "box": {
+          "FileId": "2000000000033722050",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1774247,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "6+HFzW8QM0sp0AKJ76VWTt/yqZ1q5Y74RNRBxT3A2EA=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.57835.70406876433810089.4beffaca-3fee-4154-a21f-ecd9b3bedbb3.c2203645-e73c-4760-bdbe-f1bcf32a0a05",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000033722031",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 809179,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "oGAx0lRJzsKkEJF7ncMf9rpr3wTalti+O8aCNoDoU1o=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.24736.70406876433810089.4beffaca-3fee-4154-a21f-ecd9b3bedbb3.46faec44-8cec-4a16-b73c-e851f385ea4c",
+          "Width": 584
+        }
+      },
+      "title": "Terraria",
+      "titleShort": "Terraria",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2014-11-14T00:00:00.0000000Z",
+      "age": 7
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "XblLocalCoop",
+          "Minimum": 2,
+          "Maximum": 8,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblOnlineCoop",
+          "Minimum": 2,
+          "Maximum": 8,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblLocalMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 4,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblOnlineMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 8,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "SinglePlayer",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": [
+            "Xbox"
+          ],
+          "Group": null
+        },
+        {
+          "Name": "SharedSplitScreen",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": [
+            "Xbox"
+          ],
+          "Group": null
+        },
+        {
+          "Name": "GameStreaming",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblAchievements",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblPresence",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblClubs",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XblCloudSaves",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure",
+        "Platformer",
+        "Role playing"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": false,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": true,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
   "BRZHFR5XBLQS": {
     "id": "BRZHFR5XBLQS",
     "meta": {
@@ -42993,257 +43232,6 @@
     "type": "Game",
     "purchasable": true
   },
-  "C2B4T86TXLRS": {
-    "id": "C2B4T86TXLRS",
-    "meta": {
-      "dev": "inXile entertainment, inc. ",
-      "pub": "inXile entertainment, inc. ",
-      "cover": {
-        "box": {
-          "FileId": "2000000000035448472",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 6407062,
-          "ForegroundColor": "",
-          "Height": 2160,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "LIdbHqqtyejR31406aMncVOnc6PE4BqRV32iC9J7Pzw=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.34604.65351109767529701.defb4d0d-acab-4fd9-8208-7283068f991e.34d0241a-bbac-43d8-8e46-541283f89936",
-          "Width": 2160
-        },
-        "branded": {
-          "FileId": "2000000000035448571",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 726991,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "lnRNrclW/wG5KfdFYVa2geurKoQkOajLQE9INxQlpMc=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.29846.65351109767529701.defb4d0d-acab-4fd9-8208-7283068f991e.abbda176-3f77-46f6-b053-9f13b70406e9",
-          "Width": 584
-        }
-      },
-      "title": "The Bard's Tale IV: Director's Cut",
-      "titleShort": "The Bard’s Tale IV: Director’s Cut",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2019-08-27T15:00:00.0000000Z",
-      "age": 16
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "SinglePlayer",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": [
-            "Desktop",
-            "Xbox"
-          ],
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "CapabilityXboxEnhanced",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblAchievements",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblPresence",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblClubs",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XblCloudSaves",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XPA",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure",
-        "Role playing"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": false,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": true,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "BPNDKQN84N6L": {
-    "id": "BPNDKQN84N6L",
-    "meta": {
-      "dev": "Remedy Entertainment",
-      "pub": "Xbox Game Studios",
-      "cover": {
-        "box": {
-          "FileId": "2000000000027225664",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 255163,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "pWn4NO6feex0sE43DXcF4ISEtn6VkYFoeQ2wAqo35Bs=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.27045.68618454610217617.0bf16429-e940-40f4-b483-920166ef2ce1.44c2ee69-b406-4598-8ce1-1080a236cb57",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000027225660",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 413388,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "APNWT8brPV+oY/kmS3o4Iuqx4MVJNVaj1zKk2LPZPwI=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.62208.68618454610217617.0bf16429-e940-40f4-b483-920166ef2ce1.38f7af89-0f6a-4155-96a9-62b3eb0a3fce",
-          "Width": 584
-        }
-      },
-      "title": "Quantum Break",
-      "titleShort": "Quantum Break",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2016-04-05T00:00:00.0000000Z",
-      "age": 16
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "CapabilityXboxEnhanced",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": false,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
   "BZF7N4FQWHNR": {
     "id": "BZF7N4FQWHNR",
     "meta": {
@@ -44140,58 +44128,65 @@
     "type": "Game",
     "purchasable": true
   },
-  "C5DZFZ6NC5SQ": {
-    "id": "C5DZFZ6NC5SQ",
+  "C2Z9D406G0KQ": {
+    "id": "C2Z9D406G0KQ",
     "meta": {
-      "dev": "Double Fine Productions",
-      "pub": "Double Fine Productions",
+      "dev": "OVERKILL Software™",
+      "pub": "505 Games",
       "cover": {
         "box": {
-          "FileId": "2000000000034970843",
+          "FileId": "2000000000035530970",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 2311952,
+          "FileSizeInBytes": 2126032,
           "ForegroundColor": "",
           "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "cXzZ98sIv0My6dwG2qDzSgvn9kgFfxQM2MwVDVvAhXQ=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.31857.67187313298816901.62c70448-0dd4-4a12-b42b-cdc666dbd510.bd7776b3-0c14-4bd7-9395-27887e6a16e9",
+          "UnscaledImageSHA256Hash": "KT/whoLapRkCMNuEoqCeEHWVXoQdLFls1NcwiSvYo1c=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.16169.66310835470031971.3454ddad-536a-4cf4-9c3b-605a7f9977ca.1ea2cd18-0ddf-416b-a01c-737d858bb4c8",
           "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000034970774",
+          "FileId": "2000000000035530960",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 1069885,
+          "FileSizeInBytes": 747806,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "9AkIcbu9VTdsQY8ACGWzk79TbGZCob8CnW+gkCcemwU=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.2548.67187313298816901.62c70448-0dd4-4a12-b42b-cdc666dbd510.c24e4db7-ec2e-4199-bb60-0a030e7fb982",
+          "UnscaledImageSHA256Hash": "OZDKP9tJMoGjN+B+xUODI17rzAtsswJWekicRlMzt34=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.36921.66310835470031971.3454ddad-536a-4cf4-9c3b-605a7f9977ca.6b9489a5-2969-4f96-95a8-cd9fd0c08643",
           "Width": 584
         }
       },
-      "title": "Brütal Legend",
-      "titleShort": "Brütal Legend",
+      "title": "PAYDAY 2: CRIMEWAVE EDITION",
+      "titleShort": "PAYDAY 2",
       "sub": {
         "eaPlay": false,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2014-09-22T00:00:00.0000000Z",
+      "release": "2015-06-12T00:00:00.0000000Z",
       "age": 16
     },
     "props": {
       "features": [
         {
+          "Name": "XblOnlineCoop",
+          "Minimum": 2,
+          "Maximum": 4,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
           "Name": "XblOnlineMultiPlayer",
           "Minimum": 2,
-          "Maximum": 8,
+          "Maximum": 4,
           "ApplicablePlatforms": null,
           "Group": null
         },
@@ -44211,9 +44206,7 @@
         }
       ],
       "category": [
-        "Action & adventure",
-        "Strategy",
-        "Simulation"
+        "Shooter"
       ],
       "flags": {
         "demo": false,
@@ -44226,7 +44219,7 @@
         "xbox": true,
         "cloud": false,
         "xboxog": false,
-        "x360": true,
+        "x360": false,
         "xone": true,
         "xseries": true,
         "optimized": [
@@ -44334,70 +44327,56 @@
     "type": "Game",
     "purchasable": true
   },
-  "C0X2HNVH08FB": {
-    "id": "C0X2HNVH08FB",
+  "C11KKHB5H7QJ": {
+    "id": "C11KKHB5H7QJ",
     "meta": {
-      "dev": "Respawn",
+      "dev": "Coldwood Interactive",
       "pub": "Electronic Arts",
       "cover": {
         "box": {
-          "FileId": "2000000000040238648",
+          "FileId": "2000000000040308572",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 1943153,
+          "FileSizeInBytes": 2251746,
           "ForegroundColor": "",
           "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "IoT876B5+hA5W4k690hH/gmx+AjCn1nerr10xlyTm9g=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.33826.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.43c5a5b6-584f-4b73-96a3-48c6648c4784",
+          "UnscaledImageSHA256Hash": "w3/PIEeosuDbEZnQQUv/3lSEeD9EiW6z0uu7nj59KtU=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.32707.65129518710082559.30d43137-919f-4215-820e-038b409fb968.7fd47ea5-1a58-42a2-bee6-1e1e371d9664",
           "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000040238616",
+          "FileId": "2000000000040308548",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 785364,
+          "FileSizeInBytes": 866067,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "3VWtPK8oSTESKF7UDk7uXtjfUP0K+9oLhWCItjAyogo=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.21981.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.2ec236d8-bdc1-4577-a911-ceaf08b8e172",
+          "UnscaledImageSHA256Hash": "ngXULezUjP5v0Ydqv+SHf+fGzGz1Lp1fMnL1IPcyADI=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.1438.65129518710082559.30d43137-919f-4215-820e-038b409fb968.02f2a48b-615f-40fd-ae38-6b505d68a9de",
           "Width": 584
         }
       },
-      "title": "Titanfall™ 2",
-      "titleShort": "Titanfall™ 2",
+      "title": "Unravel",
+      "titleShort": "Unravel",
       "sub": {
         "eaPlay": true,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2016-10-28T00:00:00.0000000Z",
-      "age": 16
+      "release": "2016-02-09T00:00:00.0000000Z",
+      "age": 0
     },
     "props": {
       "features": [
         {
-          "Name": "XblOnlineMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 16,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
           "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "CapabilityXboxEnhanced",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": null,
@@ -44412,12 +44391,12 @@
         }
       ],
       "category": [
-        "Shooter"
+        "Platformer"
       ],
       "flags": {
         "demo": false,
         "goldLive": false,
-        "hasDLC": true,
+        "hasDLC": false,
         "eaTrial": false
       },
       "platform": {
@@ -48754,6 +48733,112 @@
     "type": "Game",
     "purchasable": true
   },
+  "C0X2HNVH08FB": {
+    "id": "C0X2HNVH08FB",
+    "meta": {
+      "dev": "Respawn",
+      "pub": "Electronic Arts",
+      "cover": {
+        "box": {
+          "FileId": "2000000000040238648",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1943153,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "IoT876B5+hA5W4k690hH/gmx+AjCn1nerr10xlyTm9g=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.33826.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.43c5a5b6-584f-4b73-96a3-48c6648c4784",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000040238616",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 785364,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "3VWtPK8oSTESKF7UDk7uXtjfUP0K+9oLhWCItjAyogo=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.21981.65123785197113223.0191c6ed-9ff7-488b-b8cc-c338d3886461.2ec236d8-bdc1-4577-a911-ceaf08b8e172",
+          "Width": 584
+        }
+      },
+      "title": "Titanfall™ 2",
+      "titleShort": "Titanfall™ 2",
+      "sub": {
+        "eaPlay": true,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2016-10-28T00:00:00.0000000Z",
+      "age": 16
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "XblOnlineMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 16,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "CapabilityXboxEnhanced",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Shooter"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": false,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
   "C3KLDKZBHNCZ": {
     "id": "C3KLDKZBHNCZ",
     "meta": {
@@ -48870,113 +48955,6 @@
       ],
       "category": [
         "Role playing"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": true,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "BRJNRZ9N734V": {
-    "id": "BRJNRZ9N734V",
-    "meta": {
-      "dev": "Bugbear Entertainment",
-      "pub": "THQ Nordic",
-      "cover": {
-        "box": {
-          "FileId": "2000000000036049423",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1651855,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "jfoE9RHAPtwdVxTpZDbCj/b4DmTJfmJQVJ4IaI0Usrk=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.64141.69762792333465121.4086c71f-fab9-4c14-b959-3e77164a74cf.27e4efda-6f6d-4d33-b636-4d6ef45396ea",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000036049428",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 687964,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "Y4IRPBbrL9eJ2V44RLlNdhxqpJHBy4LaVYhAi69bbDg=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.33379.69762792333465121.4086c71f-fab9-4c14-b959-3e77164a74cf.d67a817e-505d-4f41-bf5c-4f183a7bdc53",
-          "Width": 584
-        }
-      },
-      "title": "Wreckfest",
-      "titleShort": "Wreckfest",
-      "sub": {
-        "eaPlay": false,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2019-08-26T23:00:00.0000000Z",
-      "age": 7
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "XblOnlineMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 16,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "GameStreaming",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure",
-        "Racing & flying"
       ],
       "flags": {
         "demo": false,
@@ -49823,99 +49801,6 @@
     "type": "Game",
     "purchasable": true
   },
-  "BRBRQCVTJG2D": {
-    "id": "BRBRQCVTJG2D",
-    "meta": {
-      "dev": "PopCap",
-      "pub": "Electronic Arts",
-      "cover": {
-        "box": {
-          "FileId": "2000000000037292629",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1951133,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "TA5Qlrnlg0rPvmEUPD3VtCxZrs4t1HzxTpA73T8sNgM=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.3660.69601674446930807.80bd09f6-7c0d-48cf-95be-ccf7f5530237.0394c9c6-20a5-4e31-9be1-934c1f0d8914",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000037292625",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 989603,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "Xx5yt6ZFG5xjeqR7KHel5ozdmPVztpHZavEqUEXeQEY=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.7775.69601674446930807.80bd09f6-7c0d-48cf-95be-ccf7f5530237.363eadaa-7e52-4642-b2a8-9bc0e1f047b1",
-          "Width": 584
-        }
-      },
-      "title": "Feeding Frenzy",
-      "titleShort": "Feeding Frenzy",
-      "sub": {
-        "eaPlay": true,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2006-03-10T00:00:00.0000000Z",
-      "age": 0
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure",
-        "Puzzle & trivia"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": false,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": false,
-        "xboxog": false,
-        "x360": true,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
   "C355T88BBX1S": {
     "id": "C355T88BBX1S",
     "meta": {
@@ -49980,6 +49865,105 @@
         },
         {
           "Name": "CapabilityXboxEnhanced",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Racing & flying"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": false,
+        "xboxog": false,
+        "x360": false,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "BXWJNW4170RM": {
+    "id": "BXWJNW4170RM",
+    "meta": {
+      "dev": "Ghost Games",
+      "pub": "Electronic Arts",
+      "cover": {
+        "box": {
+          "FileId": "2000000000040238045",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1831815,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "EWphpvS11qo00A68b6wv1OJ2hs6ilq4781+NRdgraBk=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.27153.63922543011545658.b811c016-7bf5-44e1-8dbe-39de98149fe7.a5a67495-d9ff-4018-9126-e00cf7aacf52",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000040238011",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 619701,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "m8dCj0T573yWqBB22A9XkF0lhwZHUCpQnLIcJkYlZKk=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.51099.63922543011545658.b811c016-7bf5-44e1-8dbe-39de98149fe7.7a57eaa5-576f-4337-a148-bbd650ebb55d",
+          "Width": 584
+        }
+      },
+      "title": "Need for Speed™",
+      "titleShort": "Need for Speed™",
+      "sub": {
+        "eaPlay": true,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2015-11-05T00:00:00.0000000Z",
+      "age": 12
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "XblOnlineMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 8,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "BroadcastSupport",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": null,
@@ -50890,50 +50874,50 @@
     "type": "Game",
     "purchasable": true
   },
-  "C11KKHB5H7QJ": {
-    "id": "C11KKHB5H7QJ",
+  "BRBRQCVTJG2D": {
+    "id": "BRBRQCVTJG2D",
     "meta": {
-      "dev": "Coldwood Interactive",
+      "dev": "PopCap",
       "pub": "Electronic Arts",
       "cover": {
         "box": {
-          "FileId": "2000000000040308572",
+          "FileId": "2000000000037292629",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 2251746,
+          "FileSizeInBytes": 1951133,
           "ForegroundColor": "",
           "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "w3/PIEeosuDbEZnQQUv/3lSEeD9EiW6z0uu7nj59KtU=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.32707.65129518710082559.30d43137-919f-4215-820e-038b409fb968.7fd47ea5-1a58-42a2-bee6-1e1e371d9664",
+          "UnscaledImageSHA256Hash": "TA5Qlrnlg0rPvmEUPD3VtCxZrs4t1HzxTpA73T8sNgM=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.3660.69601674446930807.80bd09f6-7c0d-48cf-95be-ccf7f5530237.0394c9c6-20a5-4e31-9be1-934c1f0d8914",
           "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000040308548",
+          "FileId": "2000000000037292625",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 866067,
+          "FileSizeInBytes": 989603,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "ngXULezUjP5v0Ydqv+SHf+fGzGz1Lp1fMnL1IPcyADI=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.1438.65129518710082559.30d43137-919f-4215-820e-038b409fb968.02f2a48b-615f-40fd-ae38-6b505d68a9de",
+          "UnscaledImageSHA256Hash": "Xx5yt6ZFG5xjeqR7KHel5ozdmPVztpHZavEqUEXeQEY=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.7775.69601674446930807.80bd09f6-7c0d-48cf-95be-ccf7f5530237.363eadaa-7e52-4642-b2a8-9bc0e1f047b1",
           "Width": 584
         }
       },
-      "title": "Unravel",
-      "titleShort": "Unravel",
+      "title": "Feeding Frenzy",
+      "titleShort": "Feeding Frenzy",
       "sub": {
         "eaPlay": true,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2016-02-09T00:00:00.0000000Z",
+      "release": "2006-03-10T00:00:00.0000000Z",
       "age": 0
     },
     "props": {
@@ -50954,7 +50938,8 @@
         }
       ],
       "category": [
-        "Platformer"
+        "Action & adventure",
+        "Puzzle & trivia"
       ],
       "flags": {
         "demo": false,
@@ -50966,197 +50951,6 @@
         "pc": false,
         "xbox": true,
         "cloud": false,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "BXWJNW4170RM": {
-    "id": "BXWJNW4170RM",
-    "meta": {
-      "dev": "Ghost Games",
-      "pub": "Electronic Arts",
-      "cover": {
-        "box": {
-          "FileId": "2000000000040238045",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1831815,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "EWphpvS11qo00A68b6wv1OJ2hs6ilq4781+NRdgraBk=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.27153.63922543011545658.b811c016-7bf5-44e1-8dbe-39de98149fe7.a5a67495-d9ff-4018-9126-e00cf7aacf52",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000040238011",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 619701,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "m8dCj0T573yWqBB22A9XkF0lhwZHUCpQnLIcJkYlZKk=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.51099.63922543011545658.b811c016-7bf5-44e1-8dbe-39de98149fe7.7a57eaa5-576f-4337-a148-bbd650ebb55d",
-          "Width": 584
-        }
-      },
-      "title": "Need for Speed™",
-      "titleShort": "Need for Speed™",
-      "sub": {
-        "eaPlay": true,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2015-11-05T00:00:00.0000000Z",
-      "age": 12
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "XblOnlineMultiPlayer",
-          "Minimum": 2,
-          "Maximum": 8,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Racing & flying"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": false,
-        "xboxog": false,
-        "x360": false,
-        "xone": true,
-        "xseries": true,
-        "optimized": [
-          "ConsoleGen8"
-        ],
-        "compatible": [
-          "ConsoleGen8",
-          "ConsoleGen9"
-        ]
-      }
-    },
-    "type": "Game",
-    "purchasable": true
-  },
-  "C2PB7STLJGS0": {
-    "id": "C2PB7STLJGS0",
-    "meta": {
-      "dev": "Visceral Games",
-      "pub": "Electronic Arts",
-      "cover": {
-        "box": {
-          "FileId": "2000000000037283684",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 1462289,
-          "ForegroundColor": "",
-          "Height": 1080,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "PjC2Fui9WGrd1+mQAIAB9uxWwRR+awT0U9UUQRWiqmg=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.12350.65552910726292335.3086e865-b330-4e23-8a9d-f940d5cff913.d5198f46-adfd-4181-a49e-ba3ae2b1834b",
-          "Width": 1080
-        },
-        "branded": {
-          "FileId": "2000000000037283680",
-          "EISListingIdentifier": null,
-          "BackgroundColor": "",
-          "Caption": "",
-          "FileSizeInBytes": 651413,
-          "ForegroundColor": "",
-          "Height": 800,
-          "ImagePositionInfo": "",
-          "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "plsfJJZp6SpzQgnBSYKToVW7mCRMZTBQeiyQXvGiUoY=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.23462.65552910726292335.3086e865-b330-4e23-8a9d-f940d5cff913.f21d4c0d-692b-4aac-bf65-b2054bfdf210",
-          "Width": 584
-        }
-      },
-      "title": "Dead Space™ 2",
-      "titleShort": "Dead Space™ 2",
-      "sub": {
-        "eaPlay": true,
-        "ubisoftConnect": false
-      }
-    },
-    "market": {
-      "release": "2011-01-25T00:00:00.0000000Z",
-      "age": 16
-    },
-    "props": {
-      "features": [
-        {
-          "Name": "BroadcastSupport",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        },
-        {
-          "Name": "XboxLive",
-          "Minimum": null,
-          "Maximum": null,
-          "ApplicablePlatforms": null,
-          "Group": null
-        }
-      ],
-      "category": [
-        "Action & adventure"
-      ],
-      "flags": {
-        "demo": false,
-        "goldLive": false,
-        "hasDLC": true,
-        "eaTrial": false
-      },
-      "platform": {
-        "pc": false,
-        "xbox": true,
-        "cloud": true,
         "xboxog": false,
         "x360": true,
         "xone": true,
@@ -51239,6 +51033,98 @@
       "category": [
         "Action & adventure",
         "Family & kids"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": false,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": true,
+        "cloud": false,
+        "xboxog": false,
+        "x360": true,
+        "xone": true,
+        "xseries": true,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": true
+  },
+  "BZ910SG8ML8X": {
+    "id": "BZ910SG8ML8X",
+    "meta": {
+      "dev": "PopCap Games",
+      "pub": "Electronic Arts",
+      "cover": {
+        "box": {
+          "FileId": "2000000000036923361",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 1528372,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "OYjjW3GHZxYT3MakO2oR1RMRCXuHDiGOsztTZg7vqwo=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.34873.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.1f3bf9de-0902-4712-aa0e-ed618b8381e8",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000036923357",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 773257,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "64j+sUy0BWHc1lKcBcAKvT/u5yYPREhHnSsdw+92ITI=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.35051.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.dff7ea3d-bc96-4999-b168-69c1ba21061f",
+          "Width": 584
+        }
+      },
+      "title": "Heavy Weapon",
+      "titleShort": "Heavy Weapon",
+      "sub": {
+        "eaPlay": true,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2007-01-17T00:00:00.0000000Z",
+      "age": 0
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure"
       ],
       "flags": {
         "demo": false,
@@ -52222,56 +52108,70 @@
     "type": "Game",
     "purchasable": true
   },
-  "BZ910SG8ML8X": {
-    "id": "BZ910SG8ML8X",
+  "BRJNRZ9N734V": {
+    "id": "BRJNRZ9N734V",
     "meta": {
-      "dev": "PopCap Games",
-      "pub": "Electronic Arts",
+      "dev": "Bugbear Entertainment",
+      "pub": "THQ Nordic",
       "cover": {
         "box": {
-          "FileId": "2000000000036923361",
+          "FileId": "2000000000036049423",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 1528372,
+          "FileSizeInBytes": 1651855,
           "ForegroundColor": "",
           "Height": 1080,
           "ImagePositionInfo": "",
           "ImagePurpose": "BoxArt",
-          "UnscaledImageSHA256Hash": "OYjjW3GHZxYT3MakO2oR1RMRCXuHDiGOsztTZg7vqwo=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.34873.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.1f3bf9de-0902-4712-aa0e-ed618b8381e8",
+          "UnscaledImageSHA256Hash": "jfoE9RHAPtwdVxTpZDbCj/b4DmTJfmJQVJ4IaI0Usrk=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.64141.69762792333465121.4086c71f-fab9-4c14-b959-3e77164a74cf.27e4efda-6f6d-4d33-b636-4d6ef45396ea",
           "Width": 1080
         },
         "branded": {
-          "FileId": "2000000000036923357",
+          "FileId": "2000000000036049428",
           "EISListingIdentifier": null,
           "BackgroundColor": "",
           "Caption": "",
-          "FileSizeInBytes": 773257,
+          "FileSizeInBytes": 687964,
           "ForegroundColor": "",
           "Height": 800,
           "ImagePositionInfo": "",
           "ImagePurpose": "BrandedKeyArt",
-          "UnscaledImageSHA256Hash": "64j+sUy0BWHc1lKcBcAKvT/u5yYPREhHnSsdw+92ITI=",
-          "Uri": "//store-images.s-microsoft.com/image/apps.35051.64123032034140827.c6168420-6a8f-4a04-b63b-69f7e2a6f5d8.dff7ea3d-bc96-4999-b168-69c1ba21061f",
+          "UnscaledImageSHA256Hash": "Y4IRPBbrL9eJ2V44RLlNdhxqpJHBy4LaVYhAi69bbDg=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.33379.69762792333465121.4086c71f-fab9-4c14-b959-3e77164a74cf.d67a817e-505d-4f41-bf5c-4f183a7bdc53",
           "Width": 584
         }
       },
-      "title": "Heavy Weapon",
-      "titleShort": "Heavy Weapon",
+      "title": "Wreckfest",
+      "titleShort": "Wreckfest",
       "sub": {
-        "eaPlay": true,
+        "eaPlay": false,
         "ubisoftConnect": false
       }
     },
     "market": {
-      "release": "2007-01-17T00:00:00.0000000Z",
-      "age": 0
+      "release": "2019-08-26T23:00:00.0000000Z",
+      "age": 7
     },
     "props": {
       "features": [
         {
+          "Name": "XblOnlineMultiPlayer",
+          "Minimum": 2,
+          "Maximum": 16,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
           "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "GameStreaming",
           "Minimum": null,
           "Maximum": null,
           "ApplicablePlatforms": null,
@@ -52286,20 +52186,21 @@
         }
       ],
       "category": [
-        "Action & adventure"
+        "Action & adventure",
+        "Racing & flying"
       ],
       "flags": {
         "demo": false,
         "goldLive": false,
-        "hasDLC": false,
+        "hasDLC": true,
         "eaTrial": false
       },
       "platform": {
         "pc": false,
         "xbox": true,
-        "cloud": false,
+        "cloud": true,
         "xboxog": false,
-        "x360": true,
+        "x360": false,
         "xone": true,
         "xseries": true,
         "optimized": [
@@ -60636,6 +60537,99 @@
     },
     "type": "Game",
     "purchasable": true
+  },
+  "BTKN78H28RPV": {
+    "id": "BTKN78H28RPV",
+    "meta": {
+      "dev": "Double Fine Productions",
+      "pub": "Microsoft Studios",
+      "cover": {
+        "box": {
+          "FileId": "2000000000034993435",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 2172196,
+          "ForegroundColor": "",
+          "Height": 1080,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BoxArt",
+          "UnscaledImageSHA256Hash": "wBkj3JbqvZJOfKJuchMTSl1kImTTTAjaj5VRdJqXcPU=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.6592.70391876699030155.da5013c1-1068-4d6c-97e5-7f1b39fdf705.164a1729-3efa-4cde-8c58-606781818bf7",
+          "Width": 1080
+        },
+        "branded": {
+          "FileId": "2000000000034993431",
+          "EISListingIdentifier": null,
+          "BackgroundColor": "",
+          "Caption": "",
+          "FileSizeInBytes": 978202,
+          "ForegroundColor": "",
+          "Height": 800,
+          "ImagePositionInfo": "",
+          "ImagePurpose": "BrandedKeyArt",
+          "UnscaledImageSHA256Hash": "jds1SOOYP83Ug7cAItGzxUeykMqjLAlwa16obnSYejE=",
+          "Uri": "//store-images.s-microsoft.com/image/apps.56205.70391876699030155.da5013c1-1068-4d6c-97e5-7f1b39fdf705.8b55b4ed-3ca6-499d-b603-2c0b4b0fea7f",
+          "Width": 584
+        }
+      },
+      "title": "Iron Brigade",
+      "titleShort": "Iron Brigade",
+      "sub": {
+        "eaPlay": false,
+        "ubisoftConnect": false
+      }
+    },
+    "market": {
+      "release": "2010-08-06T00:00:00.0000000Z",
+      "age": 12
+    },
+    "props": {
+      "features": [
+        {
+          "Name": "BroadcastSupport",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        },
+        {
+          "Name": "XboxLive",
+          "Minimum": null,
+          "Maximum": null,
+          "ApplicablePlatforms": null,
+          "Group": null
+        }
+      ],
+      "category": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "flags": {
+        "demo": false,
+        "goldLive": false,
+        "hasDLC": true,
+        "eaTrial": false
+      },
+      "platform": {
+        "pc": false,
+        "xbox": false,
+        "cloud": true,
+        "xboxog": false,
+        "x360": true,
+        "xone": false,
+        "xseries": false,
+        "optimized": [
+          "ConsoleGen8"
+        ],
+        "compatible": [
+          "ConsoleGen8",
+          "ConsoleGen9"
+        ]
+      }
+    },
+    "type": "Game",
+    "purchasable": false
   },
   "9PM9ZVWT18WR": {
     "id": "9PM9ZVWT18WR",
