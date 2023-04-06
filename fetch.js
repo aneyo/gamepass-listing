@@ -4,6 +4,7 @@ import PQueue from "p-queue";
 import path from "path";
 import chunk from "chunk";
 import prettyMilliseconds from "pretty-ms";
+import { FindImages, GetStoreLink } from "./helpers.js";
 
 import GUID_LIST from "./meta/guids.json" assert { type: "json" };
 import REGION_LIST from "./meta/regions.json" assert { type: "json" };
@@ -78,11 +79,11 @@ const idsToFetch = {};
   }
 
   const filename = `compat.json`;
-  console.log(`Writing data to ${filename}`);
+  console.log(`Writing compat data to ${filename}`);
 
   await writeFile(
     path.join(PUB_DIR, filename),
-    JSON.stringify(compatList, null, 2)
+    JSON.stringify({ updated: Date.now(), list: compatList })
   );
 }
 
@@ -99,7 +100,7 @@ Object.entries(REGION_LIST).forEach((region) => {
         const jsonData = await fetch(
           `https://catalog.gamepass.com/sigls/v2?id=${guid}&language=${region[0]}&market=${region[1]}`
         );
-        const data = await jsonData.json(); // [{suglId: "guid", title: "title"}, ...{ id: "guid" }]
+        const data = await jsonData.json();
         if (!Array.isArray(data))
           throw new Error(`${cat[0]} sigl data is not an array!`);
 
@@ -122,14 +123,14 @@ Object.entries(REGION_LIST).forEach((region) => {
     ];
     idsToFetch[region[1]] = chunk(list, 20);
 
-    console.log(`fetched ~${list.length} unique ids for ${region[0]} market.`);
+    console.log(`Fetched ${list.length} unique ids for ${region[0]} market.`);
 
-    const filename = `${region[1]}.sig.json`;
-    console.log(`Writing data to ${filename}`);
+    const filename = `${region[1].toLocaleLowerCase()}.sig.json`;
+    console.log(`Writing sig data to ${filename}`);
 
     await writeFile(
       path.join(PUB_DIR, filename),
-      JSON.stringify(regions[region[1]], null, 2)
+      JSON.stringify({ updated: Date.now(), list: regions[region[1]] })
     );
   });
 });
@@ -168,58 +169,63 @@ queue.add(function () {
           const game = {
             id: prod.ProductId,
             meta: {
-              dev: prod.LocalizedProperties[0]?.DeveloperName,
-              pub: prod.LocalizedProperties[0]?.PublisherName,
-              cover: {
-                box: prod.LocalizedProperties[0]?.Images.find(
-                  (i) => i.ImagePurpose == "BoxArt"
-                ),
-                branded: prod.LocalizedProperties[0]?.Images.find(
-                  (i) => i.ImagePurpose == "BrandedKeyArt"
-                ),
-              },
+              developer: prod.LocalizedProperties[0]?.DeveloperName,
+              publisher: prod.LocalizedProperties[0]?.PublisherName,
+              images: FindImages(
+                prod.LocalizedProperties[0]?.Images,
+                "BoxArt",
+                "BrandedKeyArt",
+                "Poster"
+              ),
               title: prod.LocalizedProperties[0]?.ProductTitle,
               titleShort: prod.LocalizedProperties[0]?.ShortTitle,
-              sub: {
-                eaPlay: false,
-                ubisoftConnect: false,
-              },
+              titleSort: prod.LocalizedProperties[0]?.SortTitle,
+              description: prod.LocalizedProperties[0]?.ProductDescription,
             },
             market: {
-              release: prod.MarketProperties[0]?.OriginalReleaseDate,
-              age: prod.MarketProperties[0]?.MinimumUserAge,
+              minAge: prod.MarketProperties[0]?.MinimumUserAge,
+              releaseDate: prod.MarketProperties[0]?.OriginalReleaseDate,
+              storeLink: GetStoreLink(
+                prod.ProductId,
+                prod.LocalizedProperties[0]?.ProductTitle ?? "",
+                region[0]
+              ),
+              isPurchasable: false,
             },
             props: {
               features: prod.Properties?.Attributes,
-              category: prod.Properties?.Categories,
+              categories: prod.Properties?.Categories,
               flags: {
-                demo: !!prod.Properties?.isDemo,
-                goldLive: !!prod.Properties?.XboxLiveGoldRequired,
+                isDemo: !!prod.Properties?.isDemo,
                 hasDLC: !!prod.Properties?.HasAddOns,
-                eaTrial: false,
+                requireGold: !!prod.Properties?.XboxLiveGoldRequired,
+                isEATrial: false,
               },
               platform: {
                 pc: false,
                 xbox: false,
                 cloud: false,
 
-                xboxog: false,
+                xboxOG: false,
                 x360: false,
-                xone: false,
-                xseries: false,
+                xOne: false,
+                xSeries: false,
 
                 optimized: prod.Properties?.XboxConsoleGenOptimized,
                 compatible: prod.Properties?.XboxConsoleGenCompatible,
               },
+              subscription: {
+                eaPlay: false,
+                ubisoftConnect: false,
+              },
             },
             type: prod.ProductType,
-            purchasable: false,
           };
 
           prod.DisplaySkuAvailabilities.forEach((sku) => {
             sku.Availabilities.forEach((av, i) => {
               if (av.Actions.includes("Purchase")) {
-                game.purchasable = true;
+                game.market.isPurchasable = true;
 
                 // getting platforms
                 av.Conditions.ClientConditions.AllowedPlatforms.forEach(
@@ -270,17 +276,17 @@ queue.add(function () {
           );
 
           // ea play
-          game.meta.sub.eaPlay =
+          game.props.subscription.eaPlay =
             regions[MARKET_NAME]["eaplayAll"].includes(game.id) ||
             regions[MARKET_NAME]["eaplayConsole"].includes(game.id);
 
           // ea trial
-          game.props.flags.eaTrial =
+          game.props.flags.isEATrial =
             regions[MARKET_NAME]["eagametrialsconsole"].includes(game.id) ||
             regions[MARKET_NAME]["eagametrialspc"].includes(game.id);
 
           // ubisoft access
-          game.meta.sub.ubisoftConnect =
+          game.props.subscription.ubisoftConnect =
             regions[MARKET_NAME]["ubisoftconsole"].includes(game.id) ||
             regions[MARKET_NAME]["ubisoftpc"].includes(game.id);
 
@@ -290,28 +296,18 @@ queue.add(function () {
     });
 
     queue.add(async function () {
-      const filename = `${region[1]}.games.json`;
-      console.log(`Writing data to ${filename}`);
+      const filename = `${region[1].toLocaleLowerCase()}.games.json`;
+      console.log(`Writing games data to ${filename}`);
 
       await writeFile(
         path.join(PUB_DIR, filename),
-        JSON.stringify(Object.fromEntries(games), null, 2)
+        JSON.stringify({ updated: Date.now(), list: [...games.values()] })
       );
     });
   });
 
   queue.add(async function () {
-    console.log(`Making an update.timestamp file`);
-    await writeFile(
-      path.join(PUB_DIR, "update.timestamp"),
-      Date.now().toString()
-    );
-
     const OP_END = performance.now();
-    console.log(
-      `Fetch done by ${prettyMilliseconds(OP_END - OP_START, {
-        verbose: true,
-      })}`
-    );
+    console.log(`Done, run time: ${prettyMilliseconds(OP_END - OP_START)}`);
   });
 });
