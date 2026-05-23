@@ -39,7 +39,7 @@ const fetch = (url) =>
       retryInitialDelay: 0,
       retryBackoff: 1,
       retryOnHttpError(error) {
-        console.error(`Fetch error: ${error}`);
+        console.error(`Fetch error: ${error.stack ?? error}`);
         return true;
       },
     },
@@ -64,7 +64,7 @@ const idsToFetch = {};
       compatList.xboxOG = JSON.parse(ogList);
       console.log(`Got ${compatList.xboxOG.length} XboxOG ids`);
     } catch (error) {
-      console.error(`Cannot get XboxOG games id list: ${error}`);
+      console.error(`Cannot get XboxOG games id list: ${error.stack ?? error}`);
     }
   }
 
@@ -74,7 +74,9 @@ const idsToFetch = {};
       compatList.xbox360 = JSON.parse(x360List);
       console.log(`Got ${compatList.xbox360.length} Xbox360 ids`);
     } catch (error) {
-      console.error(`Cannot get Xbox360 games id list: ${error}`);
+      console.error(
+        `Cannot get Xbox360 games id list: ${error.stack ?? error}`,
+      );
     }
   }
 
