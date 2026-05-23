@@ -54,7 +54,7 @@ const regions = {};
 const idsToFetch = {};
 
 {
-  console.log("-- COMPAT LIST");
+  console.log("-- COMPAT LIST --");
   const req = await fetch(LIST_URLS.compat);
   const data = await req.text();
 
@@ -62,9 +62,11 @@ const idsToFetch = {};
   if (ogList != null) {
     try {
       compatList.xboxOG = JSON.parse(ogList);
-      console.log(`Got ${compatList.xboxOG.length} XboxOG ids`);
+      console.log(`- Found ${compatList.xboxOG.length} XboxOG ids`);
     } catch (error) {
-      console.error(`Cannot get XboxOG games id list: ${error.stack ?? error}`);
+      console.error(
+        `! Cannot get XboxOG games id list: ${error.stack ?? error}`,
+      );
     }
   }
 
@@ -72,16 +74,16 @@ const idsToFetch = {};
   if (x360List != null) {
     try {
       compatList.xbox360 = JSON.parse(x360List);
-      console.log(`Got ${compatList.xbox360.length} Xbox360 ids`);
+      console.log(`- Found ${compatList.xbox360.length} Xbox360 ids`);
     } catch (error) {
       console.error(
-        `Cannot get Xbox360 games id list: ${error.stack ?? error}`,
+        `! Cannot get Xbox360 games id list: ${error.stack ?? error}`,
       );
     }
   }
 
   const filename = `compat.json`;
-  console.log(`Writing compat data to ${filename}`);
+  console.log(`+ Writing compat data to ${filename}`);
 
   await writeFile(
     path.join(PUB_DIR, filename),
@@ -89,7 +91,7 @@ const idsToFetch = {};
   );
 }
 
-console.log("-- CHANNELS DATA");
+console.log("-- CHANNELS DATA --");
 
 Object.entries(REGION_LIST).forEach((region) => {
   regions[region[1]] ??= {};
@@ -97,7 +99,7 @@ Object.entries(REGION_LIST).forEach((region) => {
   Object.entries(GUID_LIST).forEach((cat) => {
     cat[1].split(",").forEach((guid) =>
       queue.add(async function () {
-        console.log(`Getting ${cat[0]} GUIDs for ${region[1]} market.`);
+        console.log(`- Getting ${cat[0]} GUIDs for ${region[1]} market.`);
 
         const jsonData = await fetch(
           `https://catalog.gamepass.com/sigls/v2?id=${guid}&language=${region[0]}&market=${region[1]}`,
@@ -125,10 +127,10 @@ Object.entries(REGION_LIST).forEach((region) => {
     ];
     idsToFetch[region[1]] = chunk(list, 20);
 
-    console.log(`Fetched ${list.length} unique ids for ${region[0]} market.`);
+    console.log(`- Found ${list.length} unique ids for ${region[0]} market.`);
 
     const filename = `${region[1].toLocaleLowerCase()}.sig.json`;
-    console.log(`Writing sig data to ${filename}`);
+    console.log(`+ Writing sig data to ${filename}`);
 
     await writeFile(
       path.join(PUB_DIR, filename),
@@ -138,7 +140,7 @@ Object.entries(REGION_LIST).forEach((region) => {
 });
 
 queue.add(function () {
-  console.log("-- GAMES DATA");
+  console.log("-- GAMES DATA --");
 
   Object.entries(REGION_LIST).forEach((region) => {
     const MARKET_NAME = region[1];
@@ -147,7 +149,7 @@ queue.add(function () {
     idsToFetch[region[1]].forEach((ids, n) => {
       queue.add(async function () {
         console.log(
-          `Getting games data chunk ${n + 1}/${
+          `- Getting games data chunk ${n + 1}/${
             idsToFetch[region[1]].length
           } for ${MARKET_NAME} market.`,
         );
@@ -215,6 +217,7 @@ queue.add(function () {
 
                 optimized: prod.Properties?.XboxConsoleGenOptimized,
                 compatible: prod.Properties?.XboxConsoleGenCompatible,
+                unknown: [],
               },
               subscription: {
                 eaPlay: false,
@@ -232,11 +235,26 @@ queue.add(function () {
                 // getting platforms
                 av.Conditions.ClientConditions.AllowedPlatforms.forEach(
                   (plat) => {
-                    if (plat.PlatformName === "Windows.Xbox")
-                      game.props.platform.xbox = true;
-
-                    if (plat.PlatformName === "Windows.Desktop")
-                      game.props.platform.pc = true;
+                    switch (plat.PlatformName) {
+                      case "Windows.Xbox":
+                        game.props.platform.xbox = true;
+                        break;
+                      case "Windows.Desktop":
+                        game.props.platform.pc = true;
+                        break;
+                      case "Windows.8828080":
+                        game.props.platform.andromeda = true;
+                        // see: https://betawiki.net/wiki/Windows_Andromeda_OS
+                        break;
+                      default:
+                        console.warn(
+                          "Unknown platform",
+                          plat.PlatformName,
+                          `for ${prod.ProductId}`,
+                        );
+                        game.props.platform.unknown ??= [];
+                        game.props.platform.unknown.push(plat.PlatformName);
+                    }
                   },
                 );
               }
@@ -299,7 +317,7 @@ queue.add(function () {
 
     queue.add(async function () {
       const filename = `${region[1].toLocaleLowerCase()}.games.json`;
-      console.log(`Writing games data to ${filename}`);
+      console.log(`+ Writing games data to ${filename}`);
 
       await writeFile(
         path.join(PUB_DIR, filename),
@@ -310,6 +328,6 @@ queue.add(function () {
 
   queue.add(async function () {
     const OP_END = performance.now();
-    console.log(`Done, run time: ${prettyMilliseconds(OP_END - OP_START)}`);
+    console.log(`=== Done, run time: ${prettyMilliseconds(OP_END - OP_START)}`);
   });
 });
