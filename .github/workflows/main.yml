@@ -11,19 +11,22 @@ jobs:
     runs-on: ubuntu-22.04
 
     steps:
-      - name: Use this repo
+      - name: Setup this repo
         uses: actions/checkout@v3
 
-      - name: Install Dependencies
-        run: yarn
+      - name: Setup bun
+        uses: oven-sh/setup-bun@v2
 
-      - name: Fetch data
-        run: node fetch.js
+      - name: Install dependencies
+        run: bun install --frozen-lockfile --production
 
-      - name: Deploy data to Pages branch
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Run fetch script
+        run: bun fetch.js
+
+      - name: Publish data to pages branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: deploy
           publish_dir: ./publish
-          commit_message: Automated data fetch
+          commit_message: Fetch data publish

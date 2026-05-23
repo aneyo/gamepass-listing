@@ -6,9 +6,9 @@ import chunk from "chunk";
 import prettyMilliseconds from "pretty-ms";
 import { FindImages, GetStoreLink } from "./helpers.js";
 
-import GUID_LIST from "./meta/guids.json" assert { type: "json" };
-import REGION_LIST from "./meta/regions.json" assert { type: "json" };
-import LIST_URLS from "./meta/urls.json" assert { type: "json" };
+import GUID_LIST from "./meta/guids.json";
+import REGION_LIST from "./meta/regions.json";
+import LIST_URLS from "./meta/urls.json";
 
 const COMPAT_LIST_REGEX = {
   XBOXOG: /(?:gameidarrays\["xboxog"\]\s?=\s?)(\[.*\])/gi,
@@ -83,7 +83,7 @@ const idsToFetch = {};
 
   await writeFile(
     path.join(PUB_DIR, filename),
-    JSON.stringify({ updated: Date.now(), list: compatList })
+    JSON.stringify({ updated: Date.now(), list: compatList }),
   );
 }
 
@@ -98,7 +98,7 @@ Object.entries(REGION_LIST).forEach((region) => {
         console.log(`Getting ${cat[0]} GUIDs for ${region[1]} market.`);
 
         const jsonData = await fetch(
-          `https://catalog.gamepass.com/sigls/v2?id=${guid}&language=${region[0]}&market=${region[1]}`
+          `https://catalog.gamepass.com/sigls/v2?id=${guid}&language=${region[0]}&market=${region[1]}`,
         );
         const data = await jsonData.json();
         if (!Array.isArray(data))
@@ -109,7 +109,7 @@ Object.entries(REGION_LIST).forEach((region) => {
           ...regions[region[1]][cat[0]],
           ...data.filter((d) => d.id != null).map((d) => d.id),
         ];
-      })
+      }),
     );
   });
 
@@ -118,7 +118,7 @@ Object.entries(REGION_LIST).forEach((region) => {
       ...new Set(
         Object.entries(regions[region[1]])
           .filter((cat) => cat[0].startsWith("subsxgpchannel")) // use only game pass channels
-          .flat(2)
+          .flat(2),
       ),
     ];
     idsToFetch[region[1]] = chunk(list, 20);
@@ -130,7 +130,7 @@ Object.entries(REGION_LIST).forEach((region) => {
 
     await writeFile(
       path.join(PUB_DIR, filename),
-      JSON.stringify({ updated: Date.now(), list: regions[region[1]] })
+      JSON.stringify({ updated: Date.now(), list: regions[region[1]] }),
     );
   });
 });
@@ -147,7 +147,7 @@ queue.add(function () {
         console.log(
           `Getting games data chunk ${n + 1}/${
             idsToFetch[region[1]].length
-          } for ${MARKET_NAME} market.`
+          } for ${MARKET_NAME} market.`,
         );
 
         const url = `https://displaycatalog.mp.microsoft.com/v7.0/products?market=${MARKET_NAME}&languages=${
@@ -161,7 +161,7 @@ queue.add(function () {
           throw new Error(
             `No array available at chunk ${n + 1}/${
               idsToFetch[MARKET_NAME].length
-            } for ${MARKET_NAME} market.`
+            } for ${MARKET_NAME} market.`,
           );
 
         data.Products.forEach((prod) => {
@@ -175,7 +175,7 @@ queue.add(function () {
                 prod.LocalizedProperties[0]?.Images,
                 "BoxArt",
                 "BrandedKeyArt",
-                "Poster"
+                "Poster",
               ),
               title: prod.LocalizedProperties[0]?.ProductTitle,
               titleShort: prod.LocalizedProperties[0]?.ShortTitle,
@@ -188,7 +188,7 @@ queue.add(function () {
               storeLink: GetStoreLink(
                 prod.ProductId,
                 prod.LocalizedProperties[0]?.ProductTitle ?? "",
-                region[0]
+                region[0],
               ),
               isPurchasable: false,
             },
@@ -235,7 +235,7 @@ queue.add(function () {
 
                     if (plat.PlatformName === "Windows.Desktop")
                       game.props.platform.pc = true;
-                  }
+                  },
                 );
               }
             });
@@ -272,7 +272,7 @@ queue.add(function () {
 
           // cloud gaming
           game.props.platform.cloud = regions[MARKET_NAME]["allCloud"].includes(
-            game.id
+            game.id,
           );
 
           // ea play
@@ -301,7 +301,7 @@ queue.add(function () {
 
       await writeFile(
         path.join(PUB_DIR, filename),
-        JSON.stringify({ updated: Date.now(), list: [...games.values()] })
+        JSON.stringify({ updated: Date.now(), list: [...games.values()] }),
       );
     });
   });
