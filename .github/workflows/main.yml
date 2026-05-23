@@ -1,4 +1,4 @@
-name: Automated Fetching Workflow
+name: Data fetch
 
 on:
   workflow_dispatch: {}
