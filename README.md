@@ -1,0 +1,5 @@
+- fetched data saved in [`deploy`](https://github.com/aneyo/gamepass-listing/tree/deploy) branch
+- it was made as a "just for fun" project, nothing more
+- expect very janky mess
+- too lazy to explain how it works and how to read data format
+- this thing still working lol (since 2023)
